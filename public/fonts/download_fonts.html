@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Open Sans Fonts</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #333;
+        }
+        .step {
+            background: #e3f2fd;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 6px;
+            border-left: 4px solid #2196f3;
+        }
+        .download-btn {
+            display: inline-block;
+            background: #2196f3;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 10px 5px;
+            font-weight: bold;
+        }
+        .download-btn:hover {
+            background: #1976d2;
+        }
+        .note {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 6px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+        }
+        .file-list {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔤 Open Sans Font Download</h1>
+            <p>Download the exact fonts used in your SwipeGen brochure</p>
+        </div>
+
+        <div class="step">
+            <h3>Step 1: Download Open Sans Fonts</h3>
+            <p>Click the buttons below to download the required font files:</p>
+            
+            <a href="https://fonts.gstatic.com/s/opensans/v40/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVIGxA.woff2" 
+               class="download-btn" download="OpenSans-Regular.woff2">
+                Download OpenSans-Regular
+            </a>
+            
+            <a href="https://fonts.gstatic.com/s/opensans/v40/memQYaGs126MiZpBA-UFUIcVXSCEkx2cmqvXlWq8tWZ0Pw86hd0Rk8ZkWVAewA.woff2" 
+               class="download-btn" download="OpenSans-Bold.woff2">
+                Download OpenSans-Bold
+            </a>
+        </div>
+
+        <div class="note">
+            <strong>Note:</strong> The above links are WOFF2 format. For TTF files, use the steps below.
+        </div>
+
+        <div class="step">
+            <h3>Step 2: Get TTF Files (Recommended)</h3>
+            <p>For best compatibility with the PDF editor, use TTF files:</p>
+            <ol>
+                <li>Visit <a href="https://fonts.google.com/specimen/Open+Sans" target="_blank">Google Fonts - Open Sans</a></li>
+                <li>Click "Download family" button</li>
+                <li>Extract the ZIP file</li>
+                <li>Copy these files to <code>/public/fonts/</code>:
+                    <div class="file-list">
+                        OpenSans-Regular.ttf<br>
+                        OpenSans-Bold.ttf<br>
+                        OpenSans-BoldItalic.ttf (optional)
+                    </div>
+                </li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h3>Step 3: Alternative - Use System Fonts</h3>
+            <p>If you have Microsoft Office installed, Open Sans might already be available:</p>
+            <ol>
+                <li>Check <code>C:\Windows\Fonts\</code> for Open Sans files</li>
+                <li>If found, copy them to <code>/public/fonts/</code></li>
+                <li>Rename if necessary to match the expected names</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h3>Step 4: Test the Fonts</h3>
+            <p>After adding the fonts:</p>
+            <ol>
+                <li>Refresh your browser at <a href="http://localhost:3001/" target="_blank">http://localhost:3001/</a></li>
+                <li>Open browser console (F12)</li>
+                <li>Try generating a PDF</li>
+                <li>Look for these success messages:
+                    <div class="file-list">
+                        🎯 Using OpenSans-Regular - EXACT MATCH from your brochure PDF!<br>
+                        🎯 Using OpenSans-Bold - EXACT MATCH from your brochure PDF headings!
+                    </div>
+                </li>
+            </ol>
+        </div>
+
+        <div class="note">
+            <strong>Troubleshooting:</strong> If fonts still don't load, check the browser console for errors and ensure the file names match exactly (case-sensitive).
+        </div>
+    </div>
+
+    <script>
+        // Add click tracking for downloads
+        document.querySelectorAll('.download-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                console.log('Downloading:', this.textContent);
+            });
+        });
+    </script>
+</body>
+</html>

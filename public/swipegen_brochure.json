@@ -1,0 +1,69 @@
+{
+  "common": {
+    "logo": {
+      "src": "/images/logo.png",
+      "position": { "x": 40, "y": 760 },
+      "width": 100,
+      "height": 50
+    },
+    "headerImage": {
+      "src": "/images/header.png",
+      "position": { "x": 0, "y": 760 },
+      "width": 595,
+      "height": 80
+    },
+    "footerImage": {
+      "src": "/images/footer.png",
+      "position": { "x": 0, "y": 0 },
+      "width": 595,
+      "height": 60
+    },
+    "contact": {
+      "phone": "+91 98765 43210",
+      "email": "info@swipegen.com",
+      "website": "www.swipegen.com"
+    }
+  },
+  "pages": [
+    {
+      "id": 1,
+      "title": "About SwipeGen",
+      "content": {
+        "body": "SwipeGen provides innovative solutions for PDF editing, automation, and document design. We specialize in modern tools for enterprises."
+      }
+    },
+    {
+      "id": 2,
+      "title": "Our Modules",
+      "content": {
+        "modules": [
+          {
+            "number": "1",
+            "topic": "AI PDF Generation",
+            "duration": "2 hrs",
+            "type": "Workshop",
+            "description": "Learn how to create AI-powered PDFs."
+          },
+          {
+            "number": "2",
+            "topic": "PDF Automation",
+            "duration": "3 hrs",
+            "type": "Seminar",
+            "description": "Automating your workflows with PDFs."
+          }
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "title": "Custom Programs",
+      "content": {
+        "details": [
+          { "attribute": "Program", "value": "Corporate Training" },
+          { "attribute": "Duration", "value": "5 Days" },
+          { "attribute": "Mode", "value": "Online & Offline" }
+        ]
+      }
+    }
+  ]
+}
